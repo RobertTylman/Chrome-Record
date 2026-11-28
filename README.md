@@ -5,7 +5,7 @@ A Chrome extension for recording browser audio output with waveform visualizatio
 **[Install from Chrome Web Store](https://chromewebstore.google.com/detail/chrome-recorder/bfmjmjjaiefmjalpplfjeiiicddojdpf?hl=en&authuser=0)**
 
 <div align="center">
-  <img src="./docs/store-screenshots/1-record.jpg" width="100%" alt="Recording a browser tab, with the live waveform">
+  <img src="./docs/store-screenshots/0-title.jpg" width="100%" alt="Chrome Recorder: record your browser's audio">
   <table>
     <tr>
       <td width="50%" align="center">
