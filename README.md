@@ -5,25 +5,26 @@ A Chrome extension for recording browser audio output with waveform visualizatio
 **[Install from Chrome Web Store](https://chromewebstore.google.com/detail/chrome-recorder/bfmjmjjaiefmjalpplfjeiiicddojdpf?hl=en&authuser=0)**
 
 <div align="center">
+  <img src="./docs/store-screenshots/1-record.jpg" width="100%" alt="Recording a browser tab, with the live waveform">
   <table>
     <tr>
       <td width="50%" align="center">
-        <img src="./docs/screenshots/recording-theme-1.png" width="350" alt="Recording View"><br>
-        <em>Recording View (Theme 1)</em>
+        <img src="./docs/store-screenshots/2-trim.jpg" alt="Cropping a recording with the trim handles"><br>
+        <em>Precise cropping</em>
       </td>
       <td width="50%" align="center">
-        <img src="./docs/screenshots/recording-theme-2.png" width="350" alt="Recent Recordings View"><br>
-        <em>Recording View (Theme 2)</em>
+        <img src="./docs/store-screenshots/3-formats.jpg" alt="Download settings: WAV, MP3, OGG or WebM"><br>
+        <em>WAV, MP3, OGG or WebM downloads</em>
       </td>
     </tr>
     <tr>
       <td width="50%" align="center">
-        <img src="./docs/screenshots/my-recordings.png" width="350" alt="Theme 3 View"><br>
-        <em>My Recordings Screen (Theme 2)</em>
+        <img src="./docs/store-screenshots/4-library.jpg" alt="My Recordings list"><br>
+        <em>Every recording, saved</em>
       </td>
       <td width="50%" align="center">
-        <img src="./docs/screenshots/settings.png" width="350" alt="Theme 4 View"><br>
-        <em>Settings (Theme 4)</em>
+        <img src="./docs/store-screenshots/5-themes.jpg" alt="The Vintage theme and the other five themes"><br>
+        <em>Six themes, including Vintage</em>
       </td>
     </tr>
   </table>
